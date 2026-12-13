@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "SoundCloud BPM & Key",
+  "name": "SoundKey",
   "version": "0.1.0",
-  "description": "Écoute le morceau en cours dans l'onglet et donne son BPM et sa gamme.",
+  "description": "BPM et gamme du morceau en cours : écoute l'onglet et donne le BPM, la gamme et le code Camelot.",
   "icons": {
     "16": "icons/icon-16.png",
     "32": "icons/icon-32.png",
@@ -18,7 +18,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "BPM & gamme du morceau en cours",
+    "default_title": "SoundKey : BPM et gamme du morceau en cours",
     "default_icon": {
       "16": "icons/icon-16.png",
       "32": "icons/icon-32.png"

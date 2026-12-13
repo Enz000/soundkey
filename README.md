@@ -1,6 +1,6 @@
-# SoundCloud BPM & Key
+# SoundKey
 
-Extension Chrome qui écoute le morceau en cours dans l'onglet (SoundCloud, mais aussi YouTube, Bandcamp…) et affiche son BPM et sa gamme, avec la notation Camelot.
+BPM et gamme du morceau en cours. Extension Chrome qui écoute le morceau en cours dans l'onglet (SoundCloud, mais aussi YouTube, Bandcamp…) et affiche son BPM et sa gamme, avec la notation Camelot.
 
 ## Installer
 
