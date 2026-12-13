@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>BPM &amp; gamme</header>
+
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button id="tab-analyze" class="tab" role="tab" aria-selected="true" aria-controls="panel-analyze" type="button">Analyse</button>
+    <button id="tab-history" class="tab" role="tab" aria-selected="false" aria-controls="panel-history" tabindex="-1" type="button">Historique <span id="history-count"></span></button>
+  </div>
+
+  <div id="panel-analyze" role="tabpanel" aria-labelledby="tab-analyze">
+    <p id="track" class="track" hidden></p>
+
+    <section id="result" hidden>
+      <div class="metric">
+        <span id="bpm" class="value"></span>
+        <span class="unit">BPM</span>
+      </div>
+      <p id="bpm-alt" class="hint"></p>
+      <div class="metric">
+        <span id="key" class="value key"></span>
+        <span id="camelot" class="badge" title="Notation Camelot (mix harmonique)"></span>
+      </div>
+      <p id="key-en" class="hint"></p>
+    </section>
+
+    <section id="progress" hidden>
+      <p id="progress-label"></p>
+      <progress id="progress-bar" max="1" value="0"></progress>
+    </section>
+
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <button id="analyze" class="primary" type="button">Analyser le morceau en cours</button>
+    <p class="hint footer">Lance le morceau, puis clique. L'écoute dure 30 s : tu peux fermer cette fenêtre en attendant.</p>
+  </div>
+
+  <div id="panel-history" role="tabpanel" aria-labelledby="tab-history" hidden>
+    <p id="history-empty" class="hint">Aucun morceau analysé pour l'instant.</p>
+    <ul id="history-list" class="history"></ul>
+    <button id="history-clear" class="link-button" type="button" hidden>Tout effacer</button>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
