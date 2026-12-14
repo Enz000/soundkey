@@ -71,16 +71,21 @@ SoundKey mesure le BPM et la gamme musicale du morceau qui joue dans l'onglet co
 
 | Permission | Texte à coller |
 |---|---|
-| `tabCapture` | Capturer le son de l'onglet courant pendant 30 secondes, uniquement quand l'utilisateur lance une analyse, pour mesurer le BPM et la gamme du morceau. |
+| `tabCapture` | Capturer le son de l'onglet courant pendant 30 secondes, uniquement quand l'utilisateur lance une analyse, pour mesurer le BPM et la gamme du morceau. Le son est analysé sur l'appareil et n'est jamais envoyé ni conservé. |
 | `offscreen` | Le service worker ne peut pas traiter l'audio : un document offscreen (raison USER_MEDIA) reçoit le flux de l'onglet, le rejoue pour que l'utilisateur continue d'entendre la musique et l'enregistre pour l'analyse. |
 | `storage` | Garder localement l'historique des morceaux analysés (titre, artiste, lien, BPM, gamme) et l'état de l'analyse en cours. Rien n'est synchronisé ni envoyé. |
-| `activeTab` | Chrome n'autorise la capture du son d'un onglet qu'après un clic de l'utilisateur sur l'icône de l'extension dans cet onglet. |
+| `activeTab` | Chrome n'autorise la capture du son d'un onglet qu'après un clic de l'utilisateur sur l'icône de l'extension dans cet onglet. activeTab donne aussi accès au titre et à l'adresse de l'onglet, utilisés pour nommer le morceau analysé. |
 | `scripting` | Lire, dans l'onglet actif, le titre, l'artiste et la pochette du morceau affichés dans la barre de lecture, pour les associer au résultat. |
 | Accès à l'hôte (`https://soundcloud.com/*`, script de contenu) | Afficher sur les pages SoundCloud un bouton qui lance l'analyse et montre le résultat. |
 
 **Code distant** : Non, je n'utilise pas de code distant. (Tout le code, y compris Essentia.js et son fichier WebAssembly, est inclus dans le paquet.)
 
-**Utilisation des données** : ne cocher **aucune** catégorie de données collectées. Le son et l'historique restent sur l'appareil et ne sont jamais transmis.
+**Utilisation des données** : le Chrome Web Store demande de déclarer aussi les données gardées uniquement sur l'appareil. Cocher :
+
+- **Historique Web** : la liste des morceaux analysés, avec le lien de leur page SoundCloud.
+- **Contenu du site Web** : le titre, l'artiste et la pochette lus dans la page, et le son de l'onglet.
+
+Ne pas cocher les autres catégories (informations personnelles, santé, finances, authentification, communications personnelles, position, activité de l'utilisateur). Tout reste sur l'appareil : rien n'est transmis.
 
 Cocher les trois certifications :
 - Je ne vends ni ne transfère les données des utilisateurs à des tiers, en dehors des cas d'utilisation approuvés.
