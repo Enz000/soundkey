@@ -41,4 +41,13 @@ Tout se passe sur ton ordinateur : le son n'est envoyé nulle part.
 
 - Erreurs possibles sur le BPM : moitié ou double du vrai tempo. La fenêtre propose l'alternative.
 - La gamme est juste environ 70 à 80 % du temps. L'erreur classique : confondre une gamme mineure et sa majeure relative (La mineur / Do majeur).
-- Essentia.js est sous licence AGPL-3.0 (`lib/ESSENTIA-LICENSE.txt`). Pas de souci pour un usage perso. Si tu publies l'extension, elle doit être distribuée sous AGPL avec son code source.
+
+## Confidentialité
+
+Le son est analysé sur ton ordinateur et n'est envoyé nulle part. Détails dans [PRIVACY.md](PRIVACY.md).
+
+## Licence
+
+SoundKey est un logiciel libre, sous licence [GNU AGPL-3.0](LICENSE). Il utilise [Essentia.js](https://github.com/MTG/essentia.js), sous la même licence.
+
+Copyright © 2026 Enzo Santamaria.
