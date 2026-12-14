@@ -51,6 +51,8 @@ SoundKey n'est ni affilié à SoundCloud ni approuvé par SoundCloud.
 
 **Petite image promotionnelle** (440×280) : `store/promo-440x280.png`
 
+**Bannière promotionnelle extra large** (1400×560, facultative) : `store/marquee-1400x560.jpg`
+
 **Site web officiel** : https://github.com/Enz000/soundkey
 
 **URL d'assistance** : https://github.com/Enz000/soundkey/issues
